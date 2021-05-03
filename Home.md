@@ -11,7 +11,7 @@ Welcome to the baseball wiki!
         {
             "gameId": 1,
             "home": "Marvel",
-            "away": "Captin"
+            "away": "Captain"
         },
         {
             "gameId": 2,
@@ -78,7 +78,7 @@ Welcome to the baseball wiki!
             }
         },
         "away": {
-            "name": "Captin",
+            "name": "Captain",
             "score": 1,
             "players": [
                 {
