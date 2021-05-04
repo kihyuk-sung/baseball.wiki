@@ -28,3 +28,13 @@
 - [ ] 팀 선택 버튼 배치
 - [ ] 점수판 표시 (collectionView?)
 - [ ] 선수 명단 표시 (tableView?)
+
+### 야구 게임 Entity 추상화
+- [ ] Player 계층 추상화
+- [ ] Players 계층 추상화
+- [ ] Team 계층 추상화
+- [ ] Pitcher 계층 추상화
+- [ ] InningInfo 계층 추상화
+- [ ] PitchingHistory 계층 추상화
+- [ ] InningScore 계층 추상화
+- [ ] Game 계층 추상화
